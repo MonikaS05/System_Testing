@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Showing — MonikaFlex</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="siteHeader"></header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Now Showing</h1>
+        <p class="page-subtitle">Filter movies by genre or language and click any showtime to select your seats.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="booking-stepper" aria-label="Booking progress">
+          <div class="step-chip active"><span class="step-num">1</span><span>Pick Movie</span></div>
+          <span class="step-arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-chip"><span class="step-num">2</span><span>Select Seats</span></div>
+          <span class="step-arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-chip"><span class="step-num">3</span><span>Lock &amp; Pay</span></div>
+          <span class="step-arrow" aria-hidden="true">&rarr;</span>
+          <div class="step-chip"><span class="step-num">4</span><span>Digital Ticket</span></div>
+        </div>
+        <div class="filter-bar" role="search">
+          <div>
+            <label class="sr-only" for="movieSearch">Search movies</label>
+            <input type="search" id="movieSearch" class="form-input" placeholder="Search movie title or director...">
+          </div>
+          <div>
+            <label class="sr-only" for="genreFilter">Filter by genre</label>
+            <select id="genreFilter" class="form-select"><option value="">All Genres</option></select>
+          </div>
+          <div>
+            <label class="sr-only" for="languageFilter">Filter by language</label>
+            <select id="languageFilter" class="form-select"><option value="">All Languages</option></select>
+          </div>
+          <button type="button" id="clearMovieFiltersBtn" class="btn btn-secondary">Clear</button>
+        </div>
+
+        <div style="margin-bottom:16px;"><span id="moviesCount" style="font-size:0.875rem; color:var(--text-secondary);"></span></div>
+        <div class="grid-3" id="moviesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/movies.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

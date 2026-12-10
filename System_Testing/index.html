@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MonikaFlex — Movie Ticket Booking &amp; Seat Reservation</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header id="siteHeader">
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Cinema Seat Reservation &amp; Ticketing</div>
+          <h1 class="hero-title">Pick your movie, lock your seats, and get your ticket in seconds.</h1>
+          <p class="hero-subtitle">
+            Browse live showtimes across IMAX, 4DX, and 2D screens, reserve seats with real-time 5-minute checkout locking, and receive instant digital tickets.
+          </p>
+          <div class="hero-cta">
+            <a href="movies.html" class="btn btn-primary btn-lg">Browse Now Showing</a>
+            <a href="auth.html#register" class="btn btn-ghost-light btn-lg">Create Account</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="hero-metric-value">6 Movies</div>
+              <div class="hero-metric-label">12 daily showtimes</div>
+            </div>
+            <div>
+              <div class="hero-metric-value">5 Min Lock</div>
+              <div class="hero-metric-label">Protected seat hold</div>
+            </div>
+            <div>
+              <div class="hero-metric-value">Instant</div>
+              <div class="hero-metric-label">Digital ticket stub</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-preview" aria-label="Seat Booking Flow Preview">
+          <div class="preview-topbar">
+            <div class="preview-dots"><span></span><span></span><span></span></div>
+            <span>Live Seat &amp; Showtime Flow</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-row">
+              <div>
+                <div class="preview-row-title">1. Interstellar (IMAX)</div>
+                <div class="preview-row-sub">PVR Luxe Screen 1 &bull; 10:30 AM</div>
+              </div>
+              <span class="badge badge-accent">56 Seats Open</span>
+            </div>
+            <div class="preview-row">
+              <div>
+                <div class="preview-row-title">2. Seats Selected: D4, D5</div>
+                <div class="preview-row-sub">Prime Tier &bull; 5:00 min checkout lock</div>
+              </div>
+              <span class="badge badge-warning">Locked</span>
+            </div>
+            <div class="preview-row">
+              <div>
+                <div class="preview-row-title">3. Digital Ticket Issued</div>
+                <div class="preview-row-sub">Seats permanently marked unavailable</div>
+              </div>
+              <span class="badge badge-success">Confirmed</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:6px; font-size:0.8125rem; color:var(--text-muted);">
+              <span>Multi-user seat state persisted</span>
+              <a href="seats.html?movieId=MOV-101&showId=SHW-101-1" style="color:var(--accent-600); font-weight:600;">Try Seat Map &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Now Showing</h2>
+            <p class="section-desc">Choose a showtime to open the live theatre seat map.</p>
+          </div>
+          <a href="movies.html" class="btn btn-secondary">View All 6 Movies &rarr;</a>
+        </div>
+        <div class="grid-3" id="featuredMoviesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-surface); border-block: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">End-to-end booking integrity</h2>
+            <p class="section-desc">Built so every stage from seat selection to ticket verification stays synchronized.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card benefit-card">
+            <div class="icon-box rose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+              </svg>
+            </div>
+            <h3>Interactive 60-Seat Theatre Map</h3>
+            <p>Pick Classic, Prime, or Recliner seats with clear visual indicators for Available, Selected, Locked, and Booked seats.</p>
+          </div>
+          <div class="card benefit-card">
+            <div class="icon-box amber">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3>5-Minute Seat Locking</h3>
+            <p>Seats lock immediately upon entering checkout so no two users can accidentally reserve the same seat simultaneously.</p>
+          </div>
+          <div class="card benefit-card">
+            <div class="icon-box indigo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                <path d="M13 5v2M13 17v2M13 11v2"></path>
+              </svg>
+            </div>
+            <h3>Instant Digital Ticket</h3>
+            <p>Simulated payment confirmation converts locked seats into permanently booked seats and issues a unique Ticket ID.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Moviegoer Reviews</h2>
+            <p class="section-desc">Feedback from audiences booking across our screens.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card testimonial-card">
+            <p class="testimonial-quote">&ldquo;Selecting center Prime seats for Interstellar and watching the checkout timer hold them while I completed UPI was seamless.&rdquo;</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AK</div>
+              <div><div class="testimonial-name">Aditya Kulkarni</div><div class="testimonial-role">IMAX Regular</div></div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <p class="testimonial-quote">&ldquo;Even when my first payment attempt failed, my seats stayed locked long enough to retry and generate my ticket without losing them.&rdquo;</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SN</div>
+              <div><div class="testimonial-name">Sneha Nair</div><div class="testimonial-role">Weekend Moviegoer</div></div>
+            </div>
+          </div>
+          <div class="card testimonial-card">
+            <p class="testimonial-quote">&ldquo;Clean layout on mobile, transparent convenience fee breakdown, and instant access to all past ticket stubs in My Tickets.&rdquo;</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">VR</div>
+              <div><div class="testimonial-name">Vikram Rao</div><div class="testimonial-role">Bengaluru Screen 1</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/movies.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
